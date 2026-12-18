@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Merry Christmas mi Henrycito</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Nieve -->
+  <div id="snow"></div>
+
+  <!-- Canvas de confeti y fuegos artificiales -->
+  <canvas id="confetti-canvas"></canvas>
+  <canvas id="fireworks-canvas"></canvas>
+
+  <!-- Intro -->
+  <div class="intro" id="intro">
+    <h1>Merry Christmas<br>mi Henrycito</h1>
+    <p class="amor">Lo amodoro muchooo...</p>
+  </div>
+
+  <!-- Árbol de Navidad -->
+  <div class="tree-container" id="tree">
+    <div class="star">★</div>
+    <div class="tree">
+      <div class="tree-layer layer1"></div>
+      <div class="tree-layer layer2"></div>
+      <div class="tree-layer layer3"></div>
+      <div class="tree-layer layer4"></div>
+      <div class="trunk"></div>
+    </div>
+  </div>
+
+  <!-- Botón -->
+  <button class="btn-press" id="btnPress">Presiona aquí</button>
+
+  <!-- Mensajes (aparecen al presionar) -->
+  <div class="messages" id="messages">
+    <h2>Lo amo y quiero decirle:</h2>
+    <div class="phrase" style="animation-delay: 0.1s">1. Gracias por quedarse incluso en los días difíciles.</div>
+    <div class="phrase" style="animation-delay: 0.25s">2. Perdone por las veces que no lo escuché de verdad.</div>
+    <div class="phrase" style="animation-delay: 0.4s">3. Me di cuenta de todo lo bueno que hizo, aunque no se lo dijera.</div>
+    <div class="phrase" style="animation-delay: 0.55s">4. Me llena de orgullo todo lo que logró.</div>
+    <div class="phrase" style="animation-delay: 0.7s">5. A su lado me siento en casa.</div>
+    <div class="phrase" style="animation-delay: 0.85s">6. Lo que no se lo dije a tiempo, se lo digo ahora.</div>
+    <div class="phrase" style="animation-delay: 1s">7. Si tuviera que elegir otra vez, lo elegiría a usted.</div>
+  </div>
+
+  <div class="footer">Hecho con mucho amor</div>
+
+  <!-- Botón de música -->
+  <button class="music-btn" id="musicBtn" title="Música">♪</button>
+
+  <!-- Música (archivo local) -->
+  <audio id="bgMusic" loop>
+    <source src="navidad.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
